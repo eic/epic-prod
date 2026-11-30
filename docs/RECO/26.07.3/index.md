@@ -40,14 +40,14 @@
   Total Size: 3.082 TB (49996 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/DIS/BeAGLE1.03.02-5.0/eAg/9x115/q2_10to100 ===
-  RSE: JLAB-TAPE-SE                              Files: 38973/39624 (incomplete)
-  RSE: EIC-XRD                                   Files: 39624/39624 (complete)
-  Total Size: 3.519 TB (39626 files)
+  RSE: JLAB-TAPE-SE                              Files: 45562/46867 (incomplete)
+  RSE: EIC-XRD                                   Files: 46867/46867 (complete)
+  Total Size: 4.162 TB (46870 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/DIS/BeAGLE1.03.02-5.0/eAg/9x115/q2_100to10000 ===
-  RSE: JLAB-TAPE-SE                              Files: 44770/44776 (incomplete)
-  RSE: EIC-XRD                                   Files: 44776/44776 (complete)
-  Total Size: 5.397 TB (44776 files)
+  RSE: JLAB-TAPE-SE                              Files: 49996/49996 (complete)
+  RSE: EIC-XRD                                   Files: 49996/49996 (complete)
+  Total Size: 6.030 TB (49996 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/DIS/DJANGOH4.6.10-4.0/CC/Rad/eMinus-pMinus/9x275/q2_100to1000 ===
   RSE: BNL-XRD                                   Files: 5000/5000 (complete)
@@ -205,14 +205,14 @@
   Total Size: 1.045 TB (9909 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/SIDIS/pythia6-eic/1.0.0/10x100/q2_0to1 ===
-  RSE: JLAB-TAPE-SE                              Files: 3318/3318 (complete)
-  RSE: LANCASTER-XRD                             Files: 3318/3318 (complete)
-  Total Size: 403.586 GB (3318 files)
+  RSE: JLAB-TAPE-SE                              Files: 3523/3976 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 3975/3976 (incomplete)
+  Total Size: 483.912 GB (3978 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/SIDIS/pythia6-eic/1.0.0/18x275/q2_0to1 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
-  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
-  Total Size: 0.000 B (0 files)
+  RSE: JLAB-TAPE-SE                              Files: 38196/39982 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 39963/39982 (incomplete)
+  Total Size: 6.646 TB (39982 files)
 
 === epic:/RECO/26.07.3/epic_craterlake/SIDIS/pythia6-lhapdf/1.1.0/eAg_EPPS16_noradcor/9x115/x_1e-2to1e-1 ===
   RSE: JLAB-TAPE-SE                              Files: 1477/1477 (complete)
@@ -2328,8 +2328,8 @@
   Total Size: Unknown
 
 === CAMPAIGN SUMMARY ===
-  RSE: EIC-XRD                                   Total Size: 44.707 TB        Total Files: 254667
+  RSE: EIC-XRD                                   Total Size: 45.983 TB        Total Files: 267130
   RSE: BNL-XRD                                   Total Size: 85.386 TB        Total Files: 898697
-  RSE: LANCASTER-XRD                             Total Size: 403.586 GB       Total Files: 3318
-  RSE: JLAB-TAPE-SE                              Total Size: 130.428 TB       Total Files: 1156024
+  RSE: LANCASTER-XRD                             Total Size: 7.115 TB         Total Files: 43938
+  RSE: JLAB-TAPE-SE                              Total Size: 138.021 TB       Total Files: 1206240
 ```
