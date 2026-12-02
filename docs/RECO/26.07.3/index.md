@@ -2130,8 +2130,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/try3/SIDIS/pythia6-eic/1.0.0/10x275/q2_0to1 ===
-  RSE: JLAB-TAPE-SE                              Files: 1129/1227 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 1227/1227 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2500/2572 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 2572/2572 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/try3/SIDIS/pythia6-lhapdf/1.1.0/eAg_EPPS16_noradcor/9x115/x_1e-2to1e-1 ===
