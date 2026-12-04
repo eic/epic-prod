@@ -1,4 +1,19 @@
 ```
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
+  RSE: JLAB-TAPE-SE                              Files: 769/2920 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 2920/2920 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275/GoldCoating/10um ===
+  RSE: JLAB-TAPE-SE                              Files: 292/334 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 334/334 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/18x275 ===
+  RSE: JLAB-TAPE-SE                              Files: 4874/8508 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 8508/8508 (complete)
+  Total Size: Unknown
+
 === epic:/RECO/26.07.3/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/try2/SIDIS/D0_ABCONV/pythia8.306-1.1/10x100/q2_1/hiDiv ===
   RSE: BNL-XRD                                   Files: 5645/5645 (complete)
   RSE: JLAB-TAPE-SE                              Files: 5645/5645 (complete)
@@ -220,8 +235,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/SIDIS/pythia6-lhapdf/1.1.0/eAg_EPPS16_noradcor/9x115/x_1e-3to1e-2 ===
-  RSE: BNL-XRD                                   Files: 573/573 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 573/573 (complete)
+  RSE: BNL-XRD                                   Files: 572/572 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 572/572 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/SIDIS/pythia6-lhapdf/1.1.0/eAg_EPPS16_noradcor/9x115/x_1e-4to1e-3 ===
@@ -1664,14 +1679,19 @@
   RSE: EIC-XRD                                   Files: 0/0 (complete)
   Total Size: Unknown
 
+=== epic:/RECO/26.07.3/epic_craterlake/cES000004/SINGLE/neutron/5GeV/3to50deg.cES000004 ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
 === epic:/RECO/26.07.3/epic_craterlake/gES1/SINGLE/neutron/5GeV/3to50deg.gES1 ===
   RSE: BNL-XRD                                   Files: 15/15 (complete)
   RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gES2/SINGLE/neutron/5GeV/3to50deg.gES2 ===
-  RSE: BNL-XRD                                   Files: 152/152 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 152/152 (complete)
+  RSE: BNL-XRD                                   Files: 148/148 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 148/148 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gES3/SINGLE/neutron/5GeV/3to50deg.gES3 ===
@@ -1750,8 +1770,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gOP000015/SINGLE/neutron/5GeV/3to50deg.gOP000015 ===
-  RSE: BNL-XRD                                   Files: 176/176 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 176/176 (complete)
+  RSE: BNL-XRD                                   Files: 174/174 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 174/174 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gOP000016/SINGLE/neutron/5GeV/3to50deg.gOP000016 ===
@@ -1760,8 +1780,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gOP000017/SINGLE/neutron/5GeV/3to50deg.gOP000017 ===
-  RSE: BNL-XRD                                   Files: 152/152 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 152/152 (complete)
+  RSE: BNL-XRD                                   Files: 150/150 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 150/150 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gOP000018/SINGLE/neutron/5GeV/3to50deg.gOP000018 ===
@@ -2050,8 +2070,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/pOP000008/SINGLE/neutron/5GeV/3to50deg.pOP000008 ===
-  RSE: BNL-XRD                                   Files: 80/80 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 80/80 (complete)
+  RSE: BNL-XRD                                   Files: 79/79 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 79/79 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/pOP000009/SINGLE/neutron/5GeV/3to50deg.pOP000009 ===
@@ -2060,8 +2080,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/pOP000010/SINGLE/neutron/5GeV/3to50deg.pOP000010 ===
-  RSE: BNL-XRD                                   Files: 168/168 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 168/168 (complete)
+  RSE: BNL-XRD                                   Files: 156/156 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 156/156 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/pOP000011/SINGLE/neutron/5GeV/3to50deg.pOP000011 ===
