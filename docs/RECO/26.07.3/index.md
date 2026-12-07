@@ -1,26 +1,26 @@
 ```
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/GETaLM1.0.0-1.0/10GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 1396/1995 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 1995/1995 (complete)
   RSE: LANCASTER-XRD                             Files: 1995/1995 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/GETaLM1.0.0-1.1/18GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 1628/1997 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 1997/1997 (complete)
   RSE: LANCASTER-XRD                             Files: 1997/1997 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
-  RSE: JLAB-TAPE-SE                              Files: 13370/19102 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 19102/19102 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 21337/21337 (complete)
+  RSE: LANCASTER-XRD                             Files: 21337/21337 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275/GoldCoating/10um ===
-  RSE: JLAB-TAPE-SE                              Files: 6632/8183 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 8183/8183 (complete)
   RSE: LANCASTER-XRD                             Files: 8183/8183 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/18x275 ===
-  RSE: JLAB-TAPE-SE                              Files: 19763/23336 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 23336/23336 (complete)
   RSE: LANCASTER-XRD                             Files: 23334/23336 (incomplete)
   Total Size: Unknown
 
