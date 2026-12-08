@@ -10,8 +10,8 @@
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
-  RSE: JLAB-TAPE-SE                              Files: 21415/21415 (complete)
-  RSE: LANCASTER-XRD                             Files: 21415/21415 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22798/22798 (complete)
+  RSE: LANCASTER-XRD                             Files: 22798/22798 (complete)
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275/GoldCoating/10um ===
