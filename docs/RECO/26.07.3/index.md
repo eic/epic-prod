@@ -10,8 +10,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
-  RSE: JLAB-TAPE-SE                              Files: 21337/21337 (complete)
-  RSE: LANCASTER-XRD                             Files: 21337/21337 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22798/22798 (complete)
+  RSE: LANCASTER-XRD                             Files: 22798/22798 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275/GoldCoating/10um ===
@@ -1690,8 +1690,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/cES000004/SINGLE/neutron/5GeV/3to50deg.cES000004 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
-  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
+  RSE: EIC-XRD                                   Files: 12/12 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gES1/SINGLE/neutron/5GeV/3to50deg.gES1 ===
