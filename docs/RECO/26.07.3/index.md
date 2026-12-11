@@ -9,6 +9,61 @@
   RSE: LANCASTER-XRD                             Files: 1997/1997 (complete)
   Total Size: Unknown
 
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/brems/EIC_ESR_Xsuite/dataprod_rel_1.0.1/5x100/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/brems/EIC_ESR_Xsuite/dataprod_rel_1.0.1/10x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/brems/EIC_ESR_Xsuite/dataprod_rel_1.0.1/18x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/5x100/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 641/825 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 825/825 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/10x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 347/347 (complete)
+  RSE: LANCASTER-XRD                             Files: 347/347 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/18x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
+  RSE: LANCASTER-XRD                             Files: 22/22 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/touschek/EIC_ESR_Xsuite/dataprod_rel_1.0.1/5x100/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/touschek/EIC_ESR_Xsuite/dataprod_rel_1.0.1/10x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 682/682 (complete)
+  RSE: LANCASTER-XRD                             Files: 682/682 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/touschek/EIC_ESR_Xsuite/dataprod_rel_1.0.1/18x275/10000Ahr/MachineRuntime50s ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: LANCASTER-XRD                             Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/100GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 4537/4537 (complete)
+  RSE: LANCASTER-XRD                             Files: 4537/4537 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 2872/2872 (complete)
+  RSE: LANCASTER-XRD                             Files: 2872/2872 (complete)
+  Total Size: Unknown
+
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
   RSE: JLAB-TAPE-SE                              Files: 22798/22798 (complete)
   RSE: LANCASTER-XRD                             Files: 22798/22798 (complete)
@@ -1699,6 +1754,11 @@
   RSE: EIC-XRD                                   Files: 0/0 (complete)
   Total Size: Unknown
 
+=== epic:/RECO/26.07.3/epic_craterlake/cES000009/SINGLE/neutron/5GeV/3to50deg.cES000009 ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
 === epic:/RECO/26.07.3/epic_craterlake/gES1/SINGLE/neutron/5GeV/3to50deg.gES1 ===
   RSE: BNL-XRD                                   Files: 15/15 (complete)
   RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
@@ -2364,7 +2424,7 @@
   RSE: EIC-XRD                                   Files: 2/2 (complete)
   Total Size: Unknown
 
-=== -----------------------------------------------------------------------------------------------------------------------+-------------- ===
+=== ----------------------------------------------------------------------------------------------------------------------------------------------+-------------- ===
   Total Size: Unknown
 
 === CAMPAIGN SUMMARY ===
