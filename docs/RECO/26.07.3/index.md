@@ -25,8 +25,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/5x100/10000Ahr/MachineRuntime50s ===
-  RSE: JLAB-TAPE-SE                              Files: 641/825 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 825/825 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 972/972 (complete)
+  RSE: LANCASTER-XRD                             Files: 972/972 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/10x275/10000Ahr/MachineRuntime50s ===
@@ -55,13 +55,13 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/100GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 4537/4537 (complete)
-  RSE: LANCASTER-XRD                             Files: 4537/4537 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4997/4997 (complete)
+  RSE: LANCASTER-XRD                             Files: 4996/4997 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 2872/2872 (complete)
-  RSE: LANCASTER-XRD                             Files: 2872/2872 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9940/9996 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 9984/9996 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
@@ -1755,8 +1755,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/cES000009/SINGLE/neutron/5GeV/3to50deg.cES000009 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
-  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
+  RSE: EIC-XRD                                   Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/gES1/SINGLE/neutron/5GeV/3to50deg.gES1 ===
