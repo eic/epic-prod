@@ -25,8 +25,8 @@
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/5x100/10000Ahr/MachineRuntime50s ===
-  RSE: JLAB-TAPE-SE                              Files: 642/825 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 825/825 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 972/972 (complete)
+  RSE: LANCASTER-XRD                             Files: 972/972 (complete)
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/electron/coulomb/EIC_ESR_Xsuite/dataprod_rel_1.0.1/10x275/10000Ahr/MachineRuntime50s ===
@@ -55,13 +55,13 @@
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/100GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 4534/4539 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 4539/4539 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4994/4999 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 4999/4999 (complete)
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 2872/2872 (complete)
-  RSE: LANCASTER-XRD                             Files: 2872/2872 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9943/9997 (incomplete)
+  RSE: LANCASTER-XRD                             Files: 9986/9997 (incomplete)
   Total Size: Unknown
 
 === epic:/FULL/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
