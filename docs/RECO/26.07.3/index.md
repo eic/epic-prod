@@ -60,8 +60,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
-  RSE: JLAB-TAPE-SE                              Files: 9940/9996 (incomplete)
-  RSE: LANCASTER-XRD                             Files: 9984/9996 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 9997/9997 (complete)
+  RSE: LANCASTER-XRD                             Files: 9985/9997 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.3/epic_craterlake/BACKGROUNDS/SYNRAD/dataprod_rel_1.0.0/10x275 ===
