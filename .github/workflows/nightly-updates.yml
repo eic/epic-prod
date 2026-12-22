@@ -11,6 +11,13 @@ env:
 
 jobs:
   campaigns_reco:
+    # Dependabot and fork PRs get a read-only GITHUB_TOKEN and no RUCIO_CFG secret:
+    # the campaign list comes back empty and the push to the PR branch is denied.
+    # Skipping here also skips every downstream job (needs:).
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.user.login != 'dependabot[bot]')
     runs-on: ubuntu-latest
     outputs:
       campaigns: ${{ steps.campaigns_reco.outputs.campaigns }}
@@ -243,6 +250,13 @@ jobs:
           git push origin ${{ github.head_ref || github.ref_name }}
 
   campaigns_full:
+    # Dependabot and fork PRs get a read-only GITHUB_TOKEN and no RUCIO_CFG secret:
+    # the campaign list comes back empty and the push to the PR branch is denied.
+    # Skipping here also skips every downstream job (needs:).
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.user.login != 'dependabot[bot]')
     runs-on: ubuntu-latest
     outputs:
       campaigns: ${{ steps.campaigns_full.outputs.campaigns }}
