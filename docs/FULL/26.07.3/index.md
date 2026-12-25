@@ -79,6 +79,16 @@
   RSE: LANCASTER-XRD                             Files: 23336/23336 (complete)
   Total Size: Unknown
 
+=== epic:/FULL/26.07.3/epic_craterlake/try2/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/100GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/FULL/26.07.3/epic_craterlake/try2/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
 === ----------------------------------------------------------------------------------------------------------------------------------------------+-------------- ===
   Total Size: Unknown
 
