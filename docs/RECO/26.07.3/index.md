@@ -2170,6 +2170,16 @@
   RSE: JLAB-TAPE-SE                              Files: 140/140 (complete)
   Total Size: Unknown
 
+=== epic:/RECO/26.07.3/epic_craterlake/try2/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/100GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.07.3/epic_craterlake/try2/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 0/0 (complete)
+  Total Size: Unknown
+
 === epic:/RECO/26.07.3/epic_craterlake/try2/DIS/BeAGLE1.03.02-3.1/eAu/9x100/q2_1to10 ===
   RSE: BNL-XRD                                   Files: 2878/2878 (complete)
   RSE: JLAB-TAPE-SE                              Files: 2878/2878 (complete)
