@@ -433,8 +433,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/e-/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: LANCASTER-XRD                             Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/e-/500MeV/3to50deg ===
@@ -762,8 +762,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/1GeV/130to177deg ===
@@ -775,8 +775,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/2GeV/130to177deg ===
@@ -788,8 +788,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 43/43 (complete)
   RSE: EIC-XRD                                   Files: 43/43 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 43/43 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.05.0/epic_craterlake/SINGLE/neutron/5GeV/130to177deg ===

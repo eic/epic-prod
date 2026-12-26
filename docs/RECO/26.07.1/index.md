@@ -30,56 +30,56 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x100/minQ2=1 ===
-  RSE: JLAB-TAPE-SE                              Files: 1462/1462 (complete)
   RSE: ASGC-XRD                                  Files: 1462/1462 (complete)
   RSE: EIC-XRD                                   Files: 1462/1462 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1462/1462 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x100/minQ2=10 ===
-  RSE: JLAB-TAPE-SE                              Files: 900/901 (incomplete)
   RSE: ASGC-XRD                                  Files: 900/901 (incomplete)
   RSE: EIC-XRD                                   Files: 900/901 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 900/901 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x100/minQ2=100 ===
-  RSE: JLAB-TAPE-SE                              Files: 546/546 (complete)
   RSE: ASGC-XRD                                  Files: 546/546 (complete)
   RSE: EIC-XRD                                   Files: 546/546 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 546/546 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x100/minQ2=1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   RSE: ASGC-XRD                                  Files: 550/550 (complete)
   RSE: EIC-XRD                                   Files: 550/550 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x275/minQ2=1 ===
-  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   RSE: ASGC-XRD                                  Files: 550/550 (complete)
   RSE: EIC-XRD                                   Files: 550/550 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x275/minQ2=10 ===
-  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   RSE: ASGC-XRD                                  Files: 550/550 (complete)
   RSE: EIC-XRD                                   Files: 550/550 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x275/minQ2=100 ===
-  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   RSE: ASGC-XRD                                  Files: 550/550 (complete)
   RSE: EIC-XRD                                   Files: 550/550 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/NC/10x275/minQ2=1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   RSE: ASGC-XRD                                  Files: 550/550 (complete)
   RSE: EIC-XRD                                   Files: 550/550 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 550/550 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/pythia8.315-1.2/EEEMCal/NC/noRad/ep/9x275/q2_1toINF ===
-  RSE: JLAB-TAPE-SE                              Files: 9998/9998 (complete)
   RSE: EIC-XRD                                   Files: 9998/9998 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9998/9998 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/DIS/pythia8.316-1.0/NC/noRad/ep/10x100/q2_1to10 ===
@@ -103,15 +103,15 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/SIDIS/pythia6-eic/1.0.0/10x100/q2_0to1 ===
-  RSE: JLAB-TAPE-SE                              Files: 386/386 (complete)
   RSE: ASGC-XRD                                  Files: 79/386 (incomplete)
   RSE: EIC-XRD                                   Files: 386/386 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 386/386 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/Bkg_Exact1S_2us/GoldCt/10um/SIDIS/pythia6-eic/1.0.0/10x275/q2_0to1 ===
-  RSE: JLAB-TAPE-SE                              Files: 408/408 (complete)
   RSE: ASGC-XRD                                  Files: 99/408 (incomplete)
   RSE: EIC-XRD                                   Files: 408/408 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 408/408 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DDIS/rapgap3.310-1.0/noRad/ep/10x100 ===
@@ -310,32 +310,32 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x41/minQ2=1 ===
-  RSE: JLAB-TAPE-SE                              Files: 2084/2178 (incomplete)
   RSE: EIC-XRD                                   Files: 2084/2178 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 2084/2178 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x41/minQ2=10 ===
+  RSE: ASGC-XRD                                  Files: 0/2794 (incomplete)
   RSE: BNL-XRD                                   Files: 2794/2794 (complete)
   RSE: JLAB-TAPE-SE                              Files: 2794/2794 (complete)
-  RSE: ASGC-XRD                                  Files: 0/2794 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x41/minQ2=100 ===
+  RSE: ASGC-XRD                                  Files: 0/3390 (incomplete)
   RSE: BNL-XRD                                   Files: 3390/3390 (complete)
   RSE: JLAB-TAPE-SE                              Files: 3390/3390 (complete)
-  RSE: ASGC-XRD                                  Files: 0/3390 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x100/minQ2=1 ===
-  RSE: JLAB-TAPE-SE                              Files: 692/715 (incomplete)
   RSE: ASGC-XRD                                  Files: 715/715 (complete)
   RSE: EIC-XRD                                   Files: 692/715 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 692/715 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x100/minQ2=10 ===
-  RSE: JLAB-TAPE-SE                              Files: 910/959 (incomplete)
   RSE: ASGC-XRD                                  Files: 957/959 (incomplete)
   RSE: EIC-XRD                                   Files: 910/959 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 910/959 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/DIS/NC/5x100/minQ2=100 ===
@@ -604,147 +604,147 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/BH_ONLY/9x130/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 363/363 (complete)
   RSE: ASGC-XRD                                  Files: 363/363 (complete)
   RSE: EIC-XRD                                   Files: 363/363 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 363/363 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/BH_ONLY/9x130/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 408/408 (complete)
   RSE: ASGC-XRD                                  Files: 408/408 (complete)
   RSE: EIC-XRD                                   Files: 408/408 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 408/408 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/BH_ONLY/9x275/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 394/394 (complete)
   RSE: ASGC-XRD                                  Files: 394/394 (complete)
   RSE: EIC-XRD                                   Files: 394/394 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 394/394 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/BH_ONLY/9x275/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 332/332 (complete)
   RSE: ASGC-XRD                                  Files: 332/332 (complete)
   RSE: EIC-XRD                                   Files: 332/332 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 332/332 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 380/380 (complete)
   RSE: ASGC-XRD                                  Files: 380/380 (complete)
   RSE: EIC-XRD                                   Files: 380/380 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 380/380 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/emhLp ===
-  RSE: JLAB-TAPE-SE                              Files: 383/383 (complete)
   RSE: ASGC-XRD                                  Files: 383/383 (complete)
   RSE: EIC-XRD                                   Files: 383/383 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 383/383 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 375/375 (complete)
   RSE: ASGC-XRD                                  Files: 375/375 (complete)
   RSE: EIC-XRD                                   Files: 375/375 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 375/375 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/emhTp ===
-  RSE: JLAB-TAPE-SE                              Files: 429/429 (complete)
   RSE: ASGC-XRD                                  Files: 429/429 (complete)
   RSE: EIC-XRD                                   Files: 429/429 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 429/429 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/ephLm ===
-  RSE: JLAB-TAPE-SE                              Files: 441/441 (complete)
   RSE: ASGC-XRD                                  Files: 441/441 (complete)
   RSE: EIC-XRD                                   Files: 441/441 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 441/441 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/ephLp ===
-  RSE: JLAB-TAPE-SE                              Files: 397/397 (complete)
   RSE: ASGC-XRD                                  Files: 397/397 (complete)
   RSE: EIC-XRD                                   Files: 397/397 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 397/397 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/ephTm ===
-  RSE: JLAB-TAPE-SE                              Files: 379/379 (complete)
   RSE: ASGC-XRD                                  Files: 379/379 (complete)
   RSE: EIC-XRD                                   Files: 379/379 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 379/379 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x130/q2_1_100/ephTp ===
-  RSE: JLAB-TAPE-SE                              Files: 410/410 (complete)
   RSE: ASGC-XRD                                  Files: 410/410 (complete)
   RSE: EIC-XRD                                   Files: 410/410 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 410/410 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 365/365 (complete)
   RSE: ASGC-XRD                                  Files: 365/365 (complete)
   RSE: EIC-XRD                                   Files: 365/365 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 365/365 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/emhLp ===
-  RSE: JLAB-TAPE-SE                              Files: 444/444 (complete)
   RSE: ASGC-XRD                                  Files: 444/444 (complete)
   RSE: EIC-XRD                                   Files: 444/444 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 444/444 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 389/389 (complete)
   RSE: ASGC-XRD                                  Files: 389/389 (complete)
   RSE: EIC-XRD                                   Files: 389/389 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 389/389 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/emhTp ===
-  RSE: JLAB-TAPE-SE                              Files: 426/426 (complete)
   RSE: ASGC-XRD                                  Files: 426/426 (complete)
   RSE: EIC-XRD                                   Files: 426/426 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 426/426 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/ephLm ===
-  RSE: JLAB-TAPE-SE                              Files: 350/350 (complete)
   RSE: ASGC-XRD                                  Files: 350/350 (complete)
   RSE: EIC-XRD                                   Files: 350/350 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 350/350 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/ephLp ===
-  RSE: JLAB-TAPE-SE                              Files: 825/825 (complete)
   RSE: ASGC-XRD                                  Files: 825/825 (complete)
   RSE: EIC-XRD                                   Files: 825/825 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 825/825 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/ephTm ===
-  RSE: JLAB-TAPE-SE                              Files: 446/446 (complete)
   RSE: ASGC-XRD                                  Files: 446/446 (complete)
   RSE: EIC-XRD                                   Files: 446/446 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 446/446 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_BH/9x275/q2_1_100/ephTp ===
-  RSE: JLAB-TAPE-SE                              Files: 490/490 (complete)
   RSE: ASGC-XRD                                  Files: 490/490 (complete)
   RSE: EIC-XRD                                   Files: 490/490 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 490/490 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_ONLY/9x130/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 403/403 (complete)
   RSE: ASGC-XRD                                  Files: 403/403 (complete)
   RSE: EIC-XRD                                   Files: 403/403 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 403/403 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_ONLY/9x130/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 431/431 (complete)
   RSE: ASGC-XRD                                  Files: 431/431 (complete)
   RSE: EIC-XRD                                   Files: 431/431 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 431/431 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_ONLY/9x275/q2_1_100/emhLm ===
-  RSE: JLAB-TAPE-SE                              Files: 671/671 (complete)
   RSE: ASGC-XRD                                  Files: 671/671 (complete)
   RSE: EIC-XRD                                   Files: 671/671 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 671/671 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.8-1.4/DVCS_ONLY/9x275/q2_1_100/emhTm ===
-  RSE: JLAB-TAPE-SE                              Files: 646/646 (complete)
   RSE: ASGC-XRD                                  Files: 646/646 (complete)
   RSE: EIC-XRD                                   Files: 646/646 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 646/646 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/DVMP/EpIC1.1.6-1.1/unpolarised/5x41/q2_1_1000 ===
@@ -948,1448 +948,1448 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 29/29 (complete)
   RSE: ASGC-XRD                                  Files: 29/29 (complete)
   RSE: EIC-XRD                                   Files: 29/29 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 29/29 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 21/21 (complete)
   RSE: ASGC-XRD                                  Files: 21/21 (complete)
   RSE: EIC-XRD                                   Files: 21/21 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 21/21 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   RSE: ASGC-XRD                                  Files: 14/14 (complete)
   RSE: EIC-XRD                                   Files: 14/14 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 55/55 (complete)
   RSE: ASGC-XRD                                  Files: 55/55 (complete)
   RSE: EIC-XRD                                   Files: 55/55 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 55/55 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 53/53 (complete)
   RSE: ASGC-XRD                                  Files: 53/53 (complete)
   RSE: EIC-XRD                                   Files: 53/53 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 53/53 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 39/39 (complete)
   RSE: ASGC-XRD                                  Files: 39/39 (complete)
   RSE: EIC-XRD                                   Files: 39/39 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 39/39 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 18/18 (complete)
   RSE: ASGC-XRD                                  Files: 18/18 (complete)
   RSE: EIC-XRD                                   Files: 18/18 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 18/18 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 90/90 (complete)
   RSE: ASGC-XRD                                  Files: 90/90 (complete)
   RSE: EIC-XRD                                   Files: 90/90 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 90/90 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 113/113 (complete)
   RSE: ASGC-XRD                                  Files: 113/113 (complete)
   RSE: EIC-XRD                                   Files: 113/113 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 113/113 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 61/61 (complete)
   RSE: ASGC-XRD                                  Files: 61/61 (complete)
   RSE: EIC-XRD                                   Files: 61/61 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 61/61 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 129/129 (complete)
   RSE: ASGC-XRD                                  Files: 129/129 (complete)
   RSE: EIC-XRD                                   Files: 129/129 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 129/129 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e+/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   RSE: ASGC-XRD                                  Files: 36/36 (complete)
   RSE: EIC-XRD                                   Files: 36/36 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   RSE: ASGC-XRD                                  Files: 15/15 (complete)
   RSE: EIC-XRD                                   Files: 15/15 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 27/27 (complete)
   RSE: ASGC-XRD                                  Files: 27/27 (complete)
   RSE: EIC-XRD                                   Files: 27/27 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 27/27 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   RSE: ASGC-XRD                                  Files: 19/19 (complete)
   RSE: EIC-XRD                                   Files: 19/19 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   RSE: ASGC-XRD                                  Files: 14/14 (complete)
   RSE: EIC-XRD                                   Files: 14/14 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   RSE: ASGC-XRD                                  Files: 20/20 (complete)
   RSE: EIC-XRD                                   Files: 20/20 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 78/78 (complete)
   RSE: ASGC-XRD                                  Files: 78/78 (complete)
   RSE: EIC-XRD                                   Files: 78/78 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 78/78 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 84/84 (complete)
   RSE: ASGC-XRD                                  Files: 84/84 (complete)
   RSE: EIC-XRD                                   Files: 84/84 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 84/84 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 54/54 (complete)
   RSE: ASGC-XRD                                  Files: 54/54 (complete)
   RSE: EIC-XRD                                   Files: 54/54 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 54/54 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 112/112 (complete)
   RSE: ASGC-XRD                                  Files: 112/112 (complete)
   RSE: EIC-XRD                                   Files: 112/112 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 112/112 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 136/136 (complete)
   RSE: ASGC-XRD                                  Files: 136/136 (complete)
   RSE: EIC-XRD                                   Files: 136/136 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 136/136 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 75/75 (complete)
   RSE: ASGC-XRD                                  Files: 75/75 (complete)
   RSE: EIC-XRD                                   Files: 75/75 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 75/75 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 137/137 (complete)
   RSE: ASGC-XRD                                  Files: 137/137 (complete)
   RSE: EIC-XRD                                   Files: 137/137 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 137/137 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   RSE: ASGC-XRD                                  Files: 14/14 (complete)
   RSE: EIC-XRD                                   Files: 14/14 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   RSE: ASGC-XRD                                  Files: 14/14 (complete)
   RSE: EIC-XRD                                   Files: 14/14 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/e-/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 73/73 (complete)
   RSE: ASGC-XRD                                  Files: 73/73 (complete)
   RSE: EIC-XRD                                   Files: 73/73 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 73/73 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   RSE: ASGC-XRD                                  Files: 15/15 (complete)
   RSE: EIC-XRD                                   Files: 15/15 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   RSE: ASGC-XRD                                  Files: 17/17 (complete)
   RSE: EIC-XRD                                   Files: 17/17 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
   RSE: ASGC-XRD                                  Files: 28/28 (complete)
   RSE: EIC-XRD                                   Files: 28/28 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 35/35 (complete)
   RSE: ASGC-XRD                                  Files: 35/35 (complete)
   RSE: EIC-XRD                                   Files: 35/35 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 35/35 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 58/58 (complete)
   RSE: ASGC-XRD                                  Files: 58/58 (complete)
   RSE: EIC-XRD                                   Files: 58/58 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 58/58 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 25/25 (complete)
   RSE: ASGC-XRD                                  Files: 25/25 (complete)
   RSE: EIC-XRD                                   Files: 25/25 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 25/25 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 61/61 (complete)
   RSE: ASGC-XRD                                  Files: 61/61 (complete)
   RSE: EIC-XRD                                   Files: 61/61 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 61/61 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 51/51 (complete)
   RSE: ASGC-XRD                                  Files: 51/51 (complete)
   RSE: EIC-XRD                                   Files: 51/51 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 51/51 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 42/42 (complete)
   RSE: ASGC-XRD                                  Files: 42/42 (complete)
   RSE: EIC-XRD                                   Files: 42/42 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 42/42 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 90/90 (complete)
   RSE: ASGC-XRD                                  Files: 90/90 (complete)
   RSE: EIC-XRD                                   Files: 90/90 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 90/90 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/40GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 48/48 (complete)
   RSE: ASGC-XRD                                  Files: 48/48 (complete)
   RSE: EIC-XRD                                   Files: 48/48 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 48/48 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/60GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 69/69 (complete)
   RSE: ASGC-XRD                                  Files: 69/69 (complete)
   RSE: EIC-XRD                                   Files: 69/69 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 69/69 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/gamma/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   RSE: ASGC-XRD                                  Files: 40/40 (complete)
   RSE: EIC-XRD                                   Files: 40/40 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 30/30 (complete)
   RSE: ASGC-XRD                                  Files: 30/30 (complete)
   RSE: EIC-XRD                                   Files: 30/30 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 30/30 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   RSE: ASGC-XRD                                  Files: 32/32 (complete)
   RSE: EIC-XRD                                   Files: 32/32 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   RSE: ASGC-XRD                                  Files: 15/15 (complete)
   RSE: EIC-XRD                                   Files: 15/15 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 31/31 (complete)
   RSE: ASGC-XRD                                  Files: 31/31 (complete)
   RSE: EIC-XRD                                   Files: 31/31 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 31/31 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   RSE: ASGC-XRD                                  Files: 12/12 (complete)
   RSE: EIC-XRD                                   Files: 12/12 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 130/130 (complete)
   RSE: ASGC-XRD                                  Files: 130/130 (complete)
   RSE: EIC-XRD                                   Files: 130/130 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 130/130 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   RSE: ASGC-XRD                                  Files: 11/11 (complete)
   RSE: EIC-XRD                                   Files: 11/11 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 113/113 (complete)
   RSE: ASGC-XRD                                  Files: 113/113 (complete)
   RSE: EIC-XRD                                   Files: 113/113 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 113/113 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 91/91 (complete)
   RSE: ASGC-XRD                                  Files: 91/91 (complete)
   RSE: EIC-XRD                                   Files: 91/91 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 91/91 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/7 (incomplete)
   RSE: ASGC-XRD                                  Files: 6/7 (incomplete)
   RSE: EIC-XRD                                   Files: 6/7 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 6/7 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 209/209 (complete)
   RSE: ASGC-XRD                                  Files: 209/209 (complete)
   RSE: EIC-XRD                                   Files: 209/209 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 209/209 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   RSE: ASGC-XRD                                  Files: 11/11 (complete)
   RSE: EIC-XRD                                   Files: 11/11 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 26/26 (complete)
   RSE: ASGC-XRD                                  Files: 26/26 (complete)
   RSE: EIC-XRD                                   Files: 26/26 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 26/26 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   RSE: ASGC-XRD                                  Files: 20/20 (complete)
   RSE: EIC-XRD                                   Files: 20/20 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon+/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 95/95 (complete)
   RSE: ASGC-XRD                                  Files: 95/95 (complete)
   RSE: EIC-XRD                                   Files: 95/95 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 95/95 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   RSE: ASGC-XRD                                  Files: 14/14 (complete)
   RSE: EIC-XRD                                   Files: 14/14 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/14 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   RSE: ASGC-XRD                                  Files: 36/36 (complete)
   RSE: EIC-XRD                                   Files: 36/36 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   RSE: ASGC-XRD                                  Files: 15/15 (complete)
   RSE: EIC-XRD                                   Files: 15/15 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 39/39 (complete)
   RSE: ASGC-XRD                                  Files: 39/39 (complete)
   RSE: EIC-XRD                                   Files: 39/39 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 39/39 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   RSE: ASGC-XRD                                  Files: 19/19 (complete)
   RSE: EIC-XRD                                   Files: 19/19 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 119/119 (complete)
   RSE: ASGC-XRD                                  Files: 119/119 (complete)
   RSE: EIC-XRD                                   Files: 119/119 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 119/119 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   RSE: ASGC-XRD                                  Files: 22/22 (complete)
   RSE: EIC-XRD                                   Files: 22/22 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   RSE: ASGC-XRD                                  Files: 22/22 (complete)
   RSE: EIC-XRD                                   Files: 22/22 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 128/128 (complete)
   RSE: ASGC-XRD                                  Files: 128/128 (complete)
   RSE: EIC-XRD                                   Files: 128/128 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 128/128 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 37/37 (complete)
   RSE: ASGC-XRD                                  Files: 37/37 (complete)
   RSE: EIC-XRD                                   Files: 37/37 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 37/37 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 225/225 (complete)
   RSE: ASGC-XRD                                  Files: 225/225 (complete)
   RSE: EIC-XRD                                   Files: 225/225 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 225/225 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   RSE: ASGC-XRD                                  Files: 20/20 (complete)
   RSE: EIC-XRD                                   Files: 20/20 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   RSE: ASGC-XRD                                  Files: 17/17 (complete)
   RSE: EIC-XRD                                   Files: 17/17 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/kaon-/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 50/50 (complete)
   RSE: ASGC-XRD                                  Files: 50/50 (complete)
   RSE: EIC-XRD                                   Files: 50/50 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 50/50 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   RSE: ASGC-XRD                                  Files: 12/12 (complete)
   RSE: EIC-XRD                                   Files: 12/12 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 49/49 (complete)
   RSE: ASGC-XRD                                  Files: 49/49 (complete)
   RSE: EIC-XRD                                   Files: 49/49 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 49/49 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   RSE: ASGC-XRD                                  Files: 12/12 (complete)
   RSE: EIC-XRD                                   Files: 12/12 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12/12 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   RSE: ASGC-XRD                                  Files: 32/32 (complete)
   RSE: EIC-XRD                                   Files: 32/32 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 46/46 (complete)
   RSE: ASGC-XRD                                  Files: 46/46 (complete)
   RSE: EIC-XRD                                   Files: 46/46 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 46/46 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   RSE: ASGC-XRD                                  Files: 23/23 (complete)
   RSE: EIC-XRD                                   Files: 23/23 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 68/68 (complete)
   RSE: ASGC-XRD                                  Files: 68/68 (complete)
   RSE: EIC-XRD                                   Files: 68/68 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 68/68 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   RSE: ASGC-XRD                                  Files: 11/11 (complete)
   RSE: EIC-XRD                                   Files: 11/11 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/neutron/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 41/41 (complete)
   RSE: ASGC-XRD                                  Files: 41/41 (complete)
   RSE: EIC-XRD                                   Files: 41/41 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 41/41 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   RSE: ASGC-XRD                                  Files: 20/20 (complete)
   RSE: EIC-XRD                                   Files: 20/20 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 56/56 (complete)
   RSE: ASGC-XRD                                  Files: 56/56 (complete)
   RSE: EIC-XRD                                   Files: 56/56 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 56/56 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   RSE: ASGC-XRD                                  Files: 32/32 (complete)
   RSE: EIC-XRD                                   Files: 32/32 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 191/191 (complete)
   RSE: ASGC-XRD                                  Files: 191/191 (complete)
   RSE: EIC-XRD                                   Files: 191/191 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 191/191 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 21/22 (incomplete)
   RSE: ASGC-XRD                                  Files: 21/22 (incomplete)
   RSE: EIC-XRD                                   Files: 21/22 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 21/22 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 175/175 (complete)
   RSE: ASGC-XRD                                  Files: 175/175 (complete)
   RSE: EIC-XRD                                   Files: 175/175 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 175/175 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 74/74 (complete)
   RSE: ASGC-XRD                                  Files: 74/74 (complete)
   RSE: EIC-XRD                                   Files: 74/74 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 74/74 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   RSE: ASGC-XRD                                  Files: 22/22 (complete)
   RSE: EIC-XRD                                   Files: 22/22 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22/22 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 351/351 (complete)
   RSE: ASGC-XRD                                  Files: 351/351 (complete)
   RSE: EIC-XRD                                   Files: 351/351 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 351/351 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/40GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 86/86 (complete)
   RSE: ASGC-XRD                                  Files: 86/86 (complete)
   RSE: EIC-XRD                                   Files: 86/86 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 86/86 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/60GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 143/143 (complete)
   RSE: ASGC-XRD                                  Files: 143/143 (complete)
   RSE: EIC-XRD                                   Files: 143/143 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 143/143 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   RSE: ASGC-XRD                                  Files: 17/17 (complete)
   RSE: EIC-XRD                                   Files: 17/17 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi0/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 78/78 (complete)
   RSE: ASGC-XRD                                  Files: 78/78 (complete)
   RSE: EIC-XRD                                   Files: 78/78 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 78/78 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   RSE: ASGC-XRD                                  Files: 10/10 (complete)
   RSE: EIC-XRD                                   Files: 10/10 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10/10 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 33/33 (complete)
   RSE: ASGC-XRD                                  Files: 33/33 (complete)
   RSE: EIC-XRD                                   Files: 33/33 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 33/33 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   RSE: ASGC-XRD                                  Files: 13/13 (complete)
   RSE: EIC-XRD                                   Files: 13/13 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 13/13 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   RSE: ASGC-XRD                                  Files: 23/23 (complete)
   RSE: EIC-XRD                                   Files: 23/23 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 49/49 (complete)
   RSE: ASGC-XRD                                  Files: 49/49 (complete)
   RSE: EIC-XRD                                   Files: 49/49 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 49/49 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   RSE: ASGC-XRD                                  Files: 15/15 (complete)
   RSE: EIC-XRD                                   Files: 15/15 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 128/128 (complete)
   RSE: ASGC-XRD                                  Files: 128/128 (complete)
   RSE: EIC-XRD                                   Files: 128/128 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 128/128 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 27/27 (complete)
   RSE: ASGC-XRD                                  Files: 27/27 (complete)
   RSE: EIC-XRD                                   Files: 27/27 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 27/27 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   RSE: ASGC-XRD                                  Files: 19/19 (complete)
   RSE: EIC-XRD                                   Files: 19/19 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 191/191 (complete)
   RSE: ASGC-XRD                                  Files: 191/191 (complete)
   RSE: EIC-XRD                                   Files: 191/191 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 191/191 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 44/44 (complete)
   RSE: ASGC-XRD                                  Files: 44/44 (complete)
   RSE: EIC-XRD                                   Files: 44/44 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 44/44 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 347/347 (complete)
   RSE: ASGC-XRD                                  Files: 347/347 (complete)
   RSE: EIC-XRD                                   Files: 347/347 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 347/347 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi+/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 89/89 (complete)
   RSE: ASGC-XRD                                  Files: 89/89 (complete)
   RSE: EIC-XRD                                   Files: 89/89 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 89/89 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   RSE: ASGC-XRD                                  Files: 19/19 (complete)
   RSE: EIC-XRD                                   Files: 19/19 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 35/35 (complete)
   RSE: ASGC-XRD                                  Files: 35/35 (complete)
   RSE: EIC-XRD                                   Files: 35/35 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 35/35 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 24/24 (complete)
   RSE: ASGC-XRD                                  Files: 24/24 (complete)
   RSE: EIC-XRD                                   Files: 24/24 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 24/24 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   RSE: ASGC-XRD                                  Files: 36/36 (complete)
   RSE: EIC-XRD                                   Files: 36/36 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 36/36 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   RSE: ASGC-XRD                                  Files: 19/19 (complete)
   RSE: EIC-XRD                                   Files: 19/19 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 19/19 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 133/133 (complete)
   RSE: ASGC-XRD                                  Files: 133/133 (complete)
   RSE: EIC-XRD                                   Files: 133/133 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 133/133 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   RSE: ASGC-XRD                                  Files: 40/40 (complete)
   RSE: EIC-XRD                                   Files: 40/40 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   RSE: ASGC-XRD                                  Files: 11/11 (complete)
   RSE: EIC-XRD                                   Files: 11/11 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 343/343 (complete)
   RSE: ASGC-XRD                                  Files: 343/343 (complete)
   RSE: EIC-XRD                                   Files: 343/343 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 343/343 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 29/29 (complete)
   RSE: ASGC-XRD                                  Files: 29/29 (complete)
   RSE: EIC-XRD                                   Files: 29/29 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 29/29 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   RSE: ASGC-XRD                                  Files: 20/20 (complete)
   RSE: EIC-XRD                                   Files: 20/20 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 20/20 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 225/225 (complete)
   RSE: ASGC-XRD                                  Files: 225/225 (complete)
   RSE: EIC-XRD                                   Files: 225/225 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 225/225 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   RSE: ASGC-XRD                                  Files: 16/16 (complete)
   RSE: EIC-XRD                                   Files: 16/16 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/pi-/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 170/170 (complete)
   RSE: ASGC-XRD                                  Files: 170/170 (complete)
   RSE: EIC-XRD                                   Files: 170/170 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 170/170 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   RSE: ASGC-XRD                                  Files: 4/4 (complete)
   RSE: EIC-XRD                                   Files: 4/4 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4/4 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   RSE: ASGC-XRD                                  Files: 3/3 (complete)
   RSE: EIC-XRD                                   Files: 3/3 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3/3 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   RSE: ASGC-XRD                                  Files: 23/23 (complete)
   RSE: EIC-XRD                                   Files: 23/23 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   RSE: ASGC-XRD                                  Files: 11/11 (complete)
   RSE: EIC-XRD                                   Files: 11/11 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11/11 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 25/25 (complete)
   RSE: ASGC-XRD                                  Files: 25/25 (complete)
   RSE: EIC-XRD                                   Files: 25/25 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 25/25 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 38/38 (complete)
   RSE: ASGC-XRD                                  Files: 38/38 (complete)
   RSE: EIC-XRD                                   Files: 38/38 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 38/38 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   RSE: ASGC-XRD                                  Files: 40/40 (complete)
   RSE: EIC-XRD                                   Files: 40/40 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 40/40 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 34/34 (complete)
   RSE: ASGC-XRD                                  Files: 34/34 (complete)
   RSE: EIC-XRD                                   Files: 34/34 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 34/34 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   RSE: ASGC-XRD                                  Files: 8/8 (complete)
   RSE: EIC-XRD                                   Files: 8/8 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8/8 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 56/56 (complete)
   RSE: ASGC-XRD                                  Files: 56/56 (complete)
   RSE: EIC-XRD                                   Files: 56/56 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 56/56 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   RSE: ASGC-XRD                                  Files: 7/7 (complete)
   RSE: EIC-XRD                                   Files: 7/7 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7/7 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/100MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   RSE: ASGC-XRD                                  Files: 6/6 (complete)
   RSE: EIC-XRD                                   Files: 6/6 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6/6 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/100MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/200MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   RSE: ASGC-XRD                                  Files: 5/5 (complete)
   RSE: EIC-XRD                                   Files: 5/5 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5/5 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   RSE: ASGC-XRD                                  Files: 1/1 (complete)
   RSE: EIC-XRD                                   Files: 1/1 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   RSE: ASGC-XRD                                  Files: 2/2 (complete)
   RSE: EIC-XRD                                   Files: 2/2 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2/2 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/SINGLE/proton/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   RSE: ASGC-XRD                                  Files: 9/9 (complete)
   RSE: EIC-XRD                                   Files: 9/9 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9/9 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/try2/DIS/NC/5x100/minQ2=1 ===
