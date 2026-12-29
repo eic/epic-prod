@@ -1,7 +1,7 @@
 ```
 === epic:/RECO/26.03.1/epic_craterlake/DDIS/rapgap3.310-1.0/noRad/ep/10x100 ===
-  RSE: JLAB-TAPE-SE                              Files: 4370/4370 (complete)
   RSE: EIC-XRD                                   Files: 4370/4370 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4370/4370 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eCu/en/10x115/q2_1to1000 ===
@@ -75,296 +75,296 @@
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-1.3/eH2/en/10x130/q2_1to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 5580/5580 (complete)
   RSE: EIC-XRD                                   Files: 5580/5580 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 5580/5580 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-1.3/eH2/ep/10x130/q2_1to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 6852/6852 (complete)
   RSE: EIC-XRD                                   Files: 6852/6852 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 6852/6852 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-2.1/eHe3/10x166/q2_2to10 ===
-  RSE: JLAB-TAPE-SE                              Files: 11318/11318 (complete)
   RSE: EIC-XRD                                   Files: 11318/11318 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 11318/11318 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-2.1/eHe3/10x166/q2_10to100 ===
-  RSE: JLAB-TAPE-SE                              Files: 12841/12841 (complete)
   RSE: EIC-XRD                                   Files: 12841/12841 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12841/12841 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/BeAGLE1.03.02-2.1/eHe3/10x166/q2_100to10000 ===
-  RSE: JLAB-TAPE-SE                              Files: 14559/14559 (complete)
   RSE: EIC-XRD                                   Files: 14559/14559 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14559/14559 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x130/q2_1to10 ===
-  RSE: JLAB-TAPE-SE                              Files: 2518/2518 (complete)
   RSE: EIC-XRD                                   Files: 2518/2518 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2518/2518 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x130/q2_10to100 ===
-  RSE: JLAB-TAPE-SE                              Files: 3745/3745 (complete)
   RSE: EIC-XRD                                   Files: 3745/3745 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3745/3745 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x130/q2_100to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 3366/3366 (complete)
   RSE: EIC-XRD                                   Files: 3366/3366 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3366/3366 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x130/q2_1000to10000 ===
-  RSE: JLAB-TAPE-SE                              Files: 456/456 (complete)
   RSE: EIC-XRD                                   Files: 456/456 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 456/456 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x250/q2_1to10 ===
-  RSE: JLAB-TAPE-SE                              Files: 7366/7366 (complete)
   RSE: EIC-XRD                                   Files: 7366/7366 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7366/7366 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x250/q2_10to100 ===
-  RSE: JLAB-TAPE-SE                              Files: 8234/8234 (complete)
   RSE: EIC-XRD                                   Files: 8234/8234 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8234/8234 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x250/q2_100to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 9570/9570 (complete)
   RSE: EIC-XRD                                   Files: 9570/9570 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9570/9570 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/DIS/pythia6.428-1.0/NC/noRad/ep/10x250/q2_1000to10000 ===
-  RSE: JLAB-TAPE-SE                              Files: 1519/1519 (complete)
   RSE: EIC-XRD                                   Files: 1519/1519 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1519/1519 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/edecay/hminus ===
+  RSE: ASGC-XRD                                  Files: 0/257 (incomplete)
   RSE: BNL-XRD                                   Files: 257/257 (complete)
   RSE: JLAB-TAPE-SE                              Files: 257/257 (complete)
-  RSE: ASGC-XRD                                  Files: 0/257 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/edecay/hplus ===
+  RSE: ASGC-XRD                                  Files: 0/257 (incomplete)
   RSE: BNL-XRD                                   Files: 257/257 (complete)
   RSE: JLAB-TAPE-SE                              Files: 257/257 (complete)
-  RSE: ASGC-XRD                                  Files: 0/257 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/mudecay/hminus ===
+  RSE: ASGC-XRD                                  Files: 0/178 (incomplete)
   RSE: BNL-XRD                                   Files: 178/178 (complete)
   RSE: JLAB-TAPE-SE                              Files: 178/178 (complete)
-  RSE: ASGC-XRD                                  Files: 0/178 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/mudecay/hplus ===
+  RSE: ASGC-XRD                                  Files: 0/178 (incomplete)
   RSE: BNL-XRD                                   Files: 178/178 (complete)
   RSE: JLAB-TAPE-SE                              Files: 178/178 (complete)
-  RSE: ASGC-XRD                                  Files: 0/178 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.1/10x130/q2_0_10/edecay/hminus ===
+  RSE: ASGC-XRD                                  Files: 0/539 (incomplete)
   RSE: BNL-XRD                                   Files: 539/539 (complete)
   RSE: JLAB-TAPE-SE                              Files: 539/539 (complete)
-  RSE: ASGC-XRD                                  Files: 0/539 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.1/10x130/q2_0_10/edecay/hplus ===
+  RSE: ASGC-XRD                                  Files: 0/538 (incomplete)
   RSE: BNL-XRD                                   Files: 538/538 (complete)
   RSE: JLAB-TAPE-SE                              Files: 538/538 (complete)
-  RSE: ASGC-XRD                                  Files: 0/538 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x130/q2_3_10/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/287 (incomplete)
   RSE: BNL-XRD                                   Files: 287/287 (complete)
   RSE: JLAB-TAPE-SE                              Files: 287/287 (complete)
-  RSE: ASGC-XRD                                  Files: 0/287 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x130/q2_10_20/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/371 (incomplete)
   RSE: BNL-XRD                                   Files: 371/371 (complete)
   RSE: JLAB-TAPE-SE                              Files: 371/371 (complete)
-  RSE: ASGC-XRD                                  Files: 0/371 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x130/q2_20_35/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/358 (incomplete)
   RSE: BNL-XRD                                   Files: 358/358 (complete)
   RSE: JLAB-TAPE-SE                              Files: 358/358 (complete)
-  RSE: ASGC-XRD                                  Files: 0/358 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x250/q2_3_10/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/419 (incomplete)
   RSE: BNL-XRD                                   Files: 419/419 (complete)
   RSE: JLAB-TAPE-SE                              Files: 419/419 (complete)
-  RSE: ASGC-XRD                                  Files: 0/419 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x250/q2_10_20/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/515 (incomplete)
   RSE: BNL-XRD                                   Files: 515/515 (complete)
   RSE: JLAB-TAPE-SE                              Files: 515/515 (complete)
-  RSE: ASGC-XRD                                  Files: 0/515 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DEMP/DEMPgen-1.2.4/10x250/q2_20_35/pi+ ===
+  RSE: ASGC-XRD                                  Files: 0/510 (incomplete)
   RSE: BNL-XRD                                   Files: 510/510 (complete)
   RSE: JLAB-TAPE-SE                              Files: 510/510 (complete)
-  RSE: ASGC-XRD                                  Files: 0/510 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_JPSI_ABCONV/lAger3.6.1-1.0/5x41/hiAcc ===
+  RSE: ASGC-XRD                                  Files: 0/35 (incomplete)
   RSE: BNL-XRD                                   Files: 35/35 (complete)
   RSE: JLAB-TAPE-SE                              Files: 35/35 (complete)
-  RSE: ASGC-XRD                                  Files: 0/35 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_JPSI_ABCONV/lAger3.6.1-1.0/5x100/hiAcc ===
+  RSE: ASGC-XRD                                  Files: 0/81 (incomplete)
   RSE: BNL-XRD                                   Files: 81/81 (complete)
   RSE: JLAB-TAPE-SE                              Files: 81/81 (complete)
-  RSE: ASGC-XRD                                  Files: 0/81 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_JPSI_ABCONV/lAger3.6.1-1.0/10x100/hiAcc ===
+  RSE: ASGC-XRD                                  Files: 0/117 (incomplete)
   RSE: BNL-XRD                                   Files: 117/117 (complete)
   RSE: JLAB-TAPE-SE                              Files: 117/117 (complete)
-  RSE: ASGC-XRD                                  Files: 0/117 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_JPSI_ABCONV/lAger3.6.1-1.0/10x130/hiAcc ===
+  RSE: ASGC-XRD                                  Files: 0/145 (incomplete)
   RSE: BNL-XRD                                   Files: 145/145 (complete)
   RSE: JLAB-TAPE-SE                              Files: 145/145 (complete)
-  RSE: ASGC-XRD                                  Files: 0/145 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_JPSI_ABCONV/lAger3.6.1-1.0/18x275/hiAcc ===
+  RSE: ASGC-XRD                                  Files: 0/256 (incomplete)
   RSE: BNL-XRD                                   Files: 256/256 (complete)
   RSE: JLAB-TAPE-SE                              Files: 256/256 (complete)
-  RSE: ASGC-XRD                                  Files: 0/256 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_PHI_ABCONV/BeAGLE1.03.02-1.1/eAu/10x100/q2_1to10000 ===
+  RSE: ASGC-XRD                                  Files: 0/1194 (incomplete)
   RSE: BNL-XRD                                   Files: 1194/1194 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1194/1194 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1194 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_PHI_ABCONV/sartre1.39-1.0/eAu/coherent/bsat/10x100 ===
+  RSE: ASGC-XRD                                  Files: 0/1049 (incomplete)
   RSE: BNL-XRD                                   Files: 1049/1049 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1049/1049 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1049 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DIFFRACTIVE_RHO_ABCONV/sartre1.39-1.1/eAu/coherent/bsat/10x100/q2_1to20 ===
+  RSE: ASGC-XRD                                  Files: 0/2470 (incomplete)
   RSE: BNL-XRD                                   Files: 2470/2470 (complete)
   RSE: JLAB-TAPE-SE                              Files: 2470/2470 (complete)
-  RSE: ASGC-XRD                                  Files: 0/2470 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.6-1.2/5x41/q2_1_100 ===
+  RSE: ASGC-XRD                                  Files: 0/754 (incomplete)
   RSE: BNL-XRD                                   Files: 754/754 (complete)
   RSE: JLAB-TAPE-SE                              Files: 754/754 (complete)
-  RSE: ASGC-XRD                                  Files: 0/754 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.6-1.2/10x100/q2_1_100 ===
+  RSE: ASGC-XRD                                  Files: 0/1512 (incomplete)
   RSE: BNL-XRD                                   Files: 1512/1512 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1512/1512 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1512 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.6-1.2/10x130/q2_1_100 ===
+  RSE: ASGC-XRD                                  Files: 0/1559 (incomplete)
   RSE: BNL-XRD                                   Files: 1559/1559 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1559/1559 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1559 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.6-1.2/10x250/q2_1_100 ===
+  RSE: ASGC-XRD                                  Files: 0/1803 (incomplete)
   RSE: BNL-XRD                                   Files: 1803/1803 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1803/1803 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1803 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/EpIC_v1.1.6-1.2/18x275/q2_1_100 ===
+  RSE: ASGC-XRD                                  Files: 0/812 (incomplete)
   RSE: BNL-XRD                                   Files: 812/812 (complete)
   RSE: JLAB-TAPE-SE                              Files: 812/812 (complete)
-  RSE: ASGC-XRD                                  Files: 0/812 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/EpIC1.1.6-1.0/unpolarised/10x130/q2_1_1000 ===
+  RSE: ASGC-XRD                                  Files: 0/724 (incomplete)
   RSE: BNL-XRD                                   Files: 724/724 (complete)
   RSE: JLAB-TAPE-SE                              Files: 724/724 (complete)
-  RSE: ASGC-XRD                                  Files: 0/724 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/EpIC1.1.6-1.1/unpolarised/5x41/q2_1_1000 ===
+  RSE: ASGC-XRD                                  Files: 0/409 (incomplete)
   RSE: BNL-XRD                                   Files: 409/409 (complete)
   RSE: JLAB-TAPE-SE                              Files: 409/409 (complete)
-  RSE: ASGC-XRD                                  Files: 0/409 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/EpIC1.1.6-1.1/unpolarised/18x275/q2_1_1000 ===
+  RSE: ASGC-XRD                                  Files: 0/582 (incomplete)
   RSE: BNL-XRD                                   Files: 582/582 (complete)
   RSE: JLAB-TAPE-SE                              Files: 582/582 (complete)
-  RSE: ASGC-XRD                                  Files: 0/582 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/JPsi_MuMu_ABCONV/lAger3.6.1-1.0/10x130/q2_1to50 ===
+  RSE: ASGC-XRD                                  Files: 0/1529 (incomplete)
   RSE: BNL-XRD                                   Files: 1529/1529 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1529/1529 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1529 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/JPsi_MuMu_ABCONV/lAger3.6.1-1.0/10x250/q2_1to50 ===
+  RSE: ASGC-XRD                                  Files: 0/1547 (incomplete)
   RSE: BNL-XRD                                   Files: 1547/1547 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1547/1547 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1547 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/DVMP/JPsi_MuMu_ABCONV/lAger3.6.1-1.0/18x275/q2_1to50 ===
+  RSE: ASGC-XRD                                  Files: 0/1876 (incomplete)
   RSE: BNL-XRD                                   Files: 1876/1876 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1876/1876 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1876 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/MESON_SF_ABCONV/eicMesonSFGen-1.0.0/ep/5x41 ===
+  RSE: ASGC-XRD                                  Files: 0/997 (incomplete)
   RSE: BNL-XRD                                   Files: 997/997 (complete)
   RSE: JLAB-TAPE-SE                              Files: 997/997 (complete)
-  RSE: ASGC-XRD                                  Files: 0/997 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/MESON_SF_ABCONV/eicMesonSFGen-1.0.0/ep/10x100 ===
+  RSE: ASGC-XRD                                  Files: 0/1198 (incomplete)
   RSE: BNL-XRD                                   Files: 1198/1198 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1198/1198 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1198 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/MESON_SF_ABCONV/eicMesonSFGen-1.0.0/ep/10x130 ===
+  RSE: ASGC-XRD                                  Files: 0/1388 (incomplete)
   RSE: BNL-XRD                                   Files: 1388/1388 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1388/1388 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1388 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/MESON_SF_ABCONV/eicMesonSFGen-1.0.0/ep/18x275 ===
+  RSE: ASGC-XRD                                  Files: 0/1790 (incomplete)
   RSE: BNL-XRD                                   Files: 1790/1790 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1790/1790 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1790 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/PHOTOPRODUCTION_JPSI_ABCONV/coherent_ep/eSTARlight1.3.0-1.0/18x275/q2_nocut/edecay ===
+  RSE: ASGC-XRD                                  Files: 0/483 (incomplete)
   RSE: BNL-XRD                                   Files: 483/483 (complete)
   RSE: JLAB-TAPE-SE                              Files: 483/483 (complete)
-  RSE: ASGC-XRD                                  Files: 0/483 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/PHOTOPRODUCTION_JPSI_ABCONV/coherent_ep/eSTARlight1.3.0-1.0/18x275/q2_nocut/mudecay ===
+  RSE: ASGC-XRD                                  Files: 0/358 (incomplete)
   RSE: BNL-XRD                                   Files: 358/358 (complete)
   RSE: JLAB-TAPE-SE                              Files: 358/358 (complete)
-  RSE: ASGC-XRD                                  Files: 0/358 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV ===
+  RSE: ASGC-XRD                                  Files: 0/28 (incomplete)
   RSE: BNL-XRD                                   Files: 28/28 (complete)
   RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
-  RSE: ASGC-XRD                                  Files: 0/28 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake/SIDIS/D0_ABCONV/HFsim-PYTHIA/pythia8.306-1.2/ep/5x41/q2_1to10000/hiDiv ===
@@ -398,45 +398,45 @@
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/DIS/BeAGLE1.03.02-2.0/eAu/5x41/q2_1to10 ===
+  RSE: ASGC-XRD                                  Files: 0/2297 (incomplete)
   RSE: BNL-XRD                                   Files: 2297/2297 (complete)
   RSE: JLAB-TAPE-SE                              Files: 2297/2297 (complete)
-  RSE: ASGC-XRD                                  Files: 0/2297 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/DIS/BeAGLE1.03.02-2.0/eAu/5x41/q2_10to100 ===
+  RSE: ASGC-XRD                                  Files: 0/4096 (incomplete)
   RSE: BNL-XRD                                   Files: 4096/4096 (complete)
   RSE: JLAB-TAPE-SE                              Files: 4096/4096 (complete)
-  RSE: ASGC-XRD                                  Files: 0/4096 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/DIS/BeAGLE1.03.02-2.0/eAu/10x100/q2_1to10 ===
+  RSE: ASGC-XRD                                  Files: 0/3797 (incomplete)
   RSE: BNL-XRD                                   Files: 3797/3797 (complete)
   RSE: JLAB-TAPE-SE                              Files: 3797/3797 (complete)
-  RSE: ASGC-XRD                                  Files: 0/3797 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/DIS/BeAGLE1.03.02-2.0/eAu/10x100/q2_10to100 ===
+  RSE: ASGC-XRD                                  Files: 0/5998 (incomplete)
   RSE: BNL-XRD                                   Files: 5998/5998 (complete)
   RSE: JLAB-TAPE-SE                              Files: 5998/5998 (complete)
-  RSE: ASGC-XRD                                  Files: 0/5998 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/SIDIS/D0_ABCONV/HFsim-BeAGLE/BeAGLE1.03.01-2.0/eAu/5x41/q2_1to10000 ===
+  RSE: ASGC-XRD                                  Files: 0/1866 (incomplete)
   RSE: BNL-XRD                                   Files: 1866/1866 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1866/1866 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1866 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/SIDIS/D0_ABCONV/HFsim-BeAGLE/BeAGLE1.03.01-2.0/eAu/10x100/q2_1to10000 ===
+  RSE: ASGC-XRD                                  Files: 0/1987 (incomplete)
   RSE: BNL-XRD                                   Files: 1987/1987 (complete)
   RSE: JLAB-TAPE-SE                              Files: 1987/1987 (complete)
-  RSE: ASGC-XRD                                  Files: 0/1987 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.03.1/epic_craterlake_without_zdc/SIDIS/Lc_ABCONV/HFsim-BeAGLE/BeAGLE1.03.01-2.0/eAu/10x100/q2_1to10000 ===
+  RSE: ASGC-XRD                                  Files: 0/2698 (incomplete)
   RSE: BNL-XRD                                   Files: 2698/2698 (complete)
   RSE: JLAB-TAPE-SE                              Files: 2698/2698 (complete)
-  RSE: ASGC-XRD                                  Files: 0/2698 (incomplete)
   Total Size: Unknown
 
 === ----------------------------------------------------------------------------------------------------------------------------------+-------------- ===

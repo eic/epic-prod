@@ -212,13 +212,13 @@
   Total Size: Unknown
 
 === epic:/RECO/25.03.1/epic_craterlake/EXCLUSIVE/DIS/BeAGLE1.03.02-1.0/eCu/ep/10x115/q2_1to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/411 (incomplete)
   RSE: EIC-XRD                                   Files: 0/411 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 0/411 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/25.03.1/epic_craterlake/EXCLUSIVE/DIS/BeAGLE1.03.02-1.0/eHe3/10x166/q2_10to100 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/503 (incomplete)
   RSE: EIC-XRD                                   Files: 0/503 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 0/503 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/25.03.1/epic_craterlake/EXCLUSIVE/DIS/BeAGLE1.03.02-1.0/eHe3/10x166/q2_100to1000 ===
@@ -230,8 +230,8 @@
   Total Size: Unknown
 
 === epic:/RECO/25.03.1/epic_craterlake/EXCLUSIVE/DIS/BeAGLE1.03.02-1.0/eRu/ep/10x115/q2_1to1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 0/285 (incomplete)
   RSE: EIC-XRD                                   Files: 0/285 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 0/285 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/25.03.1/epic_craterlake/EXCLUSIVE/DVCS_ABCONV/5x41 ===

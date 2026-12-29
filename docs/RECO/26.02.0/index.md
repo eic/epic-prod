@@ -216,8 +216,8 @@
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/DIS/NC/10x275/minQ2=1000 ===
-  RSE: JLAB-TAPE-SE                              Files: 12785/12788 (incomplete)
   RSE: EIC-XRD                                   Files: 12788/12788 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 12785/12788 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/DIS/NC/18x275/minQ2=1 ===
