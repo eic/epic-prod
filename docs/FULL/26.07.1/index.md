@@ -495,8 +495,8 @@
   Total Size: Unknown
 
 === epic:/FULL/26.07.1/epic_craterlake/SINGLE/pi+/100MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   RSE: ASGC-XRD                                  Files: 0/0 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
   Total Size: Unknown
 
 === epic:/FULL/26.07.1/epic_craterlake/SINGLE/pi+/200MeV/3to50deg ===
