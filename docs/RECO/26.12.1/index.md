@@ -1,37 +1,42 @@
 ```
 === epic:/RECO/26.12.1/epic_craterlake/DIS/BeAGLE1.03.02-3.1/eHe3/9x166/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 917/917 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 328/917 (incomplete)
+  RSE: EIC-XRD                                   Files: 6374/6374 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 1958/6374 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/BeAGLE1.03.02-3.1/eHe3/9x166/q2_100to10000 ===
-  RSE: EIC-XRD                                   Files: 2140/2140 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 459/2140 (incomplete)
+  RSE: EIC-XRD                                   Files: 5687/5687 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2575/5687 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_1to10 ===
-  RSE: EIC-XRD                                   Files: 0/0 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 0/0 (complete)
+  RSE: EIC-XRD                                   Files: 606/606 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 582/606 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 4326/4326 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 154/4326 (incomplete)
+  RSE: EIC-XRD                                   Files: 34671/34671 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 10663/34671 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_100to1000 ===
-  RSE: EIC-XRD                                   Files: 38903/38908 (incomplete)
-  RSE: JLAB-TAPE-SE                              Files: 11676/38908 (incomplete)
+  RSE: EIC-XRD                                   Files: 49994/50000 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 27513/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_1to10 ===
-  RSE: EIC-XRD                                   Files: 301/301 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 0/301 (incomplete)
+  RSE: EIC-XRD                                   Files: 27255/27260 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 10242/27260 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 1474/1474 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 0/1474 (incomplete)
+  RSE: EIC-XRD                                   Files: 19290/19292 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 6889/19292 (incomplete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_100to1000 ===
+  RSE: EIC-XRD                                   Files: 8883/8883 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 2124/8883 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_1to10 ===
@@ -41,12 +46,12 @@
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_10to100 ===
   RSE: EIC-XRD                                   Files: 49999/49999 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 43212/49999 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 46238/49999 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_100to1000 ===
   RSE: EIC-XRD                                   Files: 49998/49998 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 39811/49998 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 43435/49998 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/SINGLE/e+/1GeV/3to50deg ===
