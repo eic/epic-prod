@@ -1,42 +1,47 @@
 ```
+=== epic:/RECO/26.12.1/epic_craterlake/DIS/BeAGLE1.03.02-3.1/eHe3/9x166/q2_1to10 ===
+  RSE: EIC-XRD                                   Files: 5849/5849 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 814/5849 (incomplete)
+  Total Size: Unknown
+
 === epic:/RECO/26.12.1/epic_craterlake/DIS/BeAGLE1.03.02-3.1/eHe3/9x166/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 6374/6374 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 1958/6374 (incomplete)
+  RSE: EIC-XRD                                   Files: 8472/8472 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 4090/8472 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/BeAGLE1.03.02-3.1/eHe3/9x166/q2_100to10000 ===
-  RSE: EIC-XRD                                   Files: 5687/5687 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 2575/5687 (incomplete)
+  RSE: EIC-XRD                                   Files: 5803/5803 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 3344/5803 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_1to10 ===
-  RSE: EIC-XRD                                   Files: 606/606 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 582/606 (incomplete)
+  RSE: EIC-XRD                                   Files: 7754/7755 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 886/7755 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 34671/34671 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 10663/34671 (incomplete)
+  RSE: EIC-XRD                                   Files: 50000/50000 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 22839/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x41/q2_100to1000 ===
   RSE: EIC-XRD                                   Files: 49994/50000 (incomplete)
-  RSE: JLAB-TAPE-SE                              Files: 27513/50000 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 33640/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_1to10 ===
-  RSE: EIC-XRD                                   Files: 27255/27260 (incomplete)
-  RSE: JLAB-TAPE-SE                              Files: 10242/27260 (incomplete)
+  RSE: EIC-XRD                                   Files: 34961/34969 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 16454/34969 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_10to100 ===
-  RSE: EIC-XRD                                   Files: 19290/19292 (incomplete)
-  RSE: JLAB-TAPE-SE                              Files: 6889/19292 (incomplete)
+  RSE: EIC-XRD                                   Files: 38257/38259 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 15840/38259 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/5x130/q2_100to1000 ===
-  RSE: EIC-XRD                                   Files: 8883/8883 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 2124/8883 (incomplete)
+  RSE: EIC-XRD                                   Files: 26743/26743 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 9993/26743 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_1to10 ===
@@ -46,12 +51,32 @@
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_10to100 ===
   RSE: EIC-XRD                                   Files: 49999/49999 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 46238/49999 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 47535/49999 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/DIS/pythia8.316-1.0/NC/noRad/ep/18x275/q2_100to1000 ===
   RSE: EIC-XRD                                   Files: 49998/49998 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 43435/49998 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 46620/49998 (incomplete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.12.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/edecay/hminus ===
+  RSE: EIC-XRD                                   Files: 546/546 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 98/546 (incomplete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.12.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/edecay/hplus ===
+  RSE: EIC-XRD                                   Files: 442/442 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 58/442 (incomplete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.12.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/mudecay/hminus ===
+  RSE: EIC-XRD                                   Files: 95/95 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 26/95 (incomplete)
+  Total Size: Unknown
+
+=== epic:/RECO/26.12.1/epic_craterlake/EXCLUSIVE/DDVCS_ABCONV/EpIC1.1.6-1.0/18x275/q2_0_10/mudecay/hplus ===
+  RSE: EIC-XRD                                   Files: 81/81 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 14/81 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.12.1/epic_craterlake/SINGLE/e+/1GeV/3to50deg ===
@@ -1459,7 +1484,7 @@
   RSE: JLAB-TAPE-SE                              Files: 1/1 (complete)
   Total Size: Unknown
 
-=== ----------------------------------------------------------------------------------------+-------------- ===
+=== -------------------------------------------------------------------------------------------------------+-------------- ===
   Total Size: Unknown
 
 === CAMPAIGN SUMMARY ===
