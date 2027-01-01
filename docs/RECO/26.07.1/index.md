@@ -824,7 +824,7 @@
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV/eSTARlight1.3.0-1.0/Upsilon1S/9x130/q2_0to1/hiAcc ===
   RSE: BNL-XRD                                   Files: 50000/50000 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 7133/50000 (incomplete)
+  RSE: JLAB-TAPE-SE                              Files: 12303/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV/eSTARlight1.3.0-1.0/Upsilon1S/9x275/q2_0to0.01/hiAcc ===
@@ -838,13 +838,13 @@
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV/eSTARlight1.3.0-1.0/Upsilon1S/9x275/q2_0to1/hiAcc ===
-  RSE: BNL-XRD                                   Files: 45178/45178 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 917/45178 (incomplete)
+  RSE: BNL-XRD                                   Files: 50000/50000 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 7218/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV/eSTARlight1.3.0-1.0/Upsilon1S/9x275/q2_0to1/hiDiv ===
-  RSE: BNL-XRD                                   Files: 52/52 (complete)
-  RSE: JLAB-TAPE-SE                              Files: 32/52 (incomplete)
+  RSE: BNL-XRD                                   Files: 50000/50000 (complete)
+  RSE: JLAB-TAPE-SE                              Files: 8857/50000 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/26.07.1/epic_craterlake/EXCLUSIVE/UPSILON_ABCONV/eSTARlight1.3.0-1.0/Upsilon2S/9x130/q2_0to0.01/hiAcc ===

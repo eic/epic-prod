@@ -797,83 +797,63 @@
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon+/200MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon+/200MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 23/23 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon+/500MeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 56/56 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon+/500MeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 18/18 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon+/500MeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/1GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 57/57 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/1GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 32/32 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/1GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/2GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 101/101 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/2GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 63/63 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/2GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 39/39 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/5GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 267/267 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/5GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 85/85 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/5GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 74/74 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/10GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 581/581 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/10GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 139/139 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/10GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 128/128 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/20GeV/3to50deg ===
-  RSE: JLAB-TAPE-SE                              Files: 386/386 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/20GeV/45to135deg ===
-  RSE: JLAB-TAPE-SE                              Files: 238/238 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/20GeV/130to177deg ===
-  RSE: JLAB-TAPE-SE                              Files: 210/210 (complete)
   Total Size: Unknown
 
 === epic:/RECO/26.02.0/epic_craterlake/SINGLE/kaon-/100MeV/3to50deg ===
