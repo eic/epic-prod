@@ -44,36 +44,47 @@
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/Bkg_1SignalPer2usFrame/Synrad_18GeV_Vac_10000Ahr_Runtime_10ms_Egas_All_18GeV_Hgas_275GeV/DIS/NC/18x275/minQ2=1 ===
+  RSE: JLAB-TAPE-SE                              Files: 16069/16069 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/Bkg_OnlyPer2usFrame/Synrad_18GeV_Vac_10000Ahr_Runtime_10ms_Egas_All_18GeV_Hgas_275GeV/BACKGROUNDS/BEAMGAS/proton/pythia8.306-1.0/275GeV ===
+  RSE: JLAB-TAPE-SE                              Files: 14568/14622 (incomplete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/Bkg_RealisticSignalPer2usFrame/Synrad_18GeV_Vac_10000Ahr_Runtime_10ms_Egas_All_18GeV_Hgas_275GeV/SIDIS/pythia6-eic/1.0.0/18x275/q2_0to1 ===
+  RSE: JLAB-TAPE-SE                              Files: 68715/68715 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eAu/10x100/q2_1to10 ===
+  RSE: JLAB-TAPE-SE                              Files: 5099/5099 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eAu/10x100/q2_10to100 ===
+  RSE: JLAB-TAPE-SE                              Files: 6293/6293 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eCu/en/10x115/q2_1to1000 ===
+  RSE: JLAB-TAPE-SE                              Files: 586/586 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eCu/ep/10x115/q2_1to1000 ===
+  RSE: JLAB-TAPE-SE                              Files: 512/512 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eHe3/10x166/q2_1to10 ===
+  RSE: JLAB-TAPE-SE                              Files: 271/271 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eHe3/10x166/q2_10to100 ===
+  RSE: JLAB-TAPE-SE                              Files: 539/539 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eHe3/10x166/q2_100to1000 ===
+  RSE: JLAB-TAPE-SE                              Files: 542/542 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eRu/en/10x115/q2_1to1000 ===
+  RSE: JLAB-TAPE-SE                              Files: 589/589 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.06.1/epic_craterlake/DIS/BeAGLE1.03.02-1.0/eRu/ep/10x115/q2_1to1000 ===

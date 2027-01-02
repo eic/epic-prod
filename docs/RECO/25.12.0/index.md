@@ -1308,69 +1308,91 @@
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/2GeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 61/61 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/2GeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 109/109 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/5GeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 98/98 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/5GeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 126/126 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/5GeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 175/175 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/10GeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 158/158 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/10GeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 164/164 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/10GeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 149/149 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/20GeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 372/372 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/20GeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 299/299 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/20GeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 489/489 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/100MeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/100MeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/100MeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/200MeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 16/16 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/200MeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 17/17 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/200MeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 15/15 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/500MeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/500MeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 28/28 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi+/500MeV/130to177deg ===
+  RSE: JLAB-TAPE-SE                              Files: 79/79 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi-/1GeV/3to50deg ===
+  RSE: JLAB-TAPE-SE                              Files: 47/47 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi-/1GeV/45to135deg ===
+  RSE: JLAB-TAPE-SE                              Files: 45/45 (complete)
   Total Size: Unknown
 
 === epic:/RECO/25.12.0/epic_craterlake/SINGLE/pi-/1GeV/130to177deg ===
